@@ -1,1 +1,1 @@
-# TON Dev Community projects
+# Проекты TON Dev Community

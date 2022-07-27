@@ -1,13 +1,13 @@
 # My menu
-* [Home][home]
-* [Lessons][lessons]
-  * [TVM][tvm]
-  * [Blockchain][blockchain]
-  * [TON Network][tonnetwork]
+* [Главная][home]
+* [Уроки][lessons]
+  * [Виртуальная машина TON][tvm]
+  * [Блокчейн][blockchain]
+  * [Сеть TON][tonnetwork]
   * [Func/Fift/Tact][funcfifttact]
-  * [Tools][tools]
-  * [Smart Contract Standards][smartcontracts]
-* [Projects][projects]
+  * [Инструменты][tools]
+  * [Стандарты смарт контрактов][smartcontracts]
+* [Проекты][projects]
 
 
 
