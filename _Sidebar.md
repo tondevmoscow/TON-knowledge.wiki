@@ -13,12 +13,12 @@
 
 [home]: https://github.com/tondevru/TON-knowledge/wiki/Home
 
-[lessons]: https://github.com/myproject/wiki/Technical-documentation
-[tvm]: https://github.com/myproject/wiki/Technical-documentation
-[tonnetwork]: https://github.com/myproject/wiki/Technical-documentation
-[blockchain]: https://github.com/myproject/wiki/Technical-documentation
-[funcfifttact]: https://github.com/myproject/wiki/Technical-documentation
-[tools]: https://github.com/myproject/wiki/Technical-documentation
-[smartcontracts]: https://github.com/myproject/wiki/Technical-documentation
+[lessons]: https://github.com/tondevru/TON-knowledge/wiki/Lessons
+[tvm]: https://github.com/tondevru/TON-knowledge/wiki/Tvm
+[tonnetwork]: https://github.com/tondevru/TON-knowledge/wiki/TonNetwork
+[blockchain]: https://github.com/tondevru/TON-knowledge/wiki/Blockchain
+[funcfifttact]: https://github.com/tondevru/TON-knowledge/wiki/FuncFiftTact
+[tools]: https://github.com/tondevru/TON-knowledge/wiki/Tools
+[smartcontracts]: https://github.com/tondevru/TON-knowledge/wiki/SmartContracts
 
-[projects]: https://github.com/myproject/wiki/User-manual
+[projects]: https://github.com/tondevru/TON-knowledge/wiki/Projects
